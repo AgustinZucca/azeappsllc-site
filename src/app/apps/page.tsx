@@ -1,12 +1,34 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Our Apps - AZE Apps",
   description: "Explore mobile applications by Aze Apps LLC.",
 };
 
-const apps = [
+type App = {
+  name: string;
+  subtitle: string;
+  description: string;
+  icon: string;
+  /** Leave out until the app is live; the card then says "Coming soon". */
+  appStoreUrl?: string;
+  links?: { label: string; href: string }[];
+};
+
+const apps: App[] = [
+  {
+    name: "Nightlog",
+    subtitle: "Hear your night",
+    description:
+      "Nightlog records your night and finds the moments that matter: snoring, talking, a noisy AC. Hear them in the morning, then test what helps. Everything stays on your iPhone.",
+    icon: "/nightlog-icon.png",
+    links: [
+      { label: "Support", href: "/nightlog/support" },
+      { label: "Privacy", href: "/nightlog/privacy" },
+    ],
+  },
   {
     name: "Tranqui",
     subtitle: "Bienestar emocional",
@@ -14,7 +36,7 @@ const apps = [
       "Your companion for emotional wellbeing. Tranqui helps you find balance and tranquility in your daily life with tools designed to support your emotional health.",
     appStoreUrl:
       "https://apps.apple.com/us/app/tranqui-bienestar-emocional/id6757107339",
-    platforms: ["iOS"] as const,
+    icon: "/tranqui-icon.png",
   },
 ];
 
@@ -37,7 +59,7 @@ export default function Apps() {
             >
               <div className="w-24 h-24 bg-cream rounded-2xl flex items-center justify-center flex-shrink-0">
                 <Image
-                  src="/tranqui-icon.png"
+                  src={app.icon}
                   alt={app.name}
                   width={80}
                   height={80}
@@ -50,7 +72,8 @@ export default function Apps() {
                 </h2>
                 <p className="text-navy/50 text-sm mb-2">{app.subtitle}</p>
                 <p className="text-navy/70 mb-4">{app.description}</p>
-                <div className="flex gap-3 justify-center md:justify-start">
+                <div className="flex flex-wrap gap-3 items-center justify-center md:justify-start">
+                  {app.appStoreUrl ? (
                   <a
                     href={app.appStoreUrl}
                     target="_blank"
@@ -62,6 +85,20 @@ export default function Apps() {
                     </svg>
                     App Store
                   </a>
+                  ) : (
+                    <span className="inline-flex items-center bg-navy/10 text-navy px-4 py-2.5 rounded-lg font-medium text-sm">
+                      Coming soon to iOS
+                    </span>
+                  )}
+                  {app.links?.map((link) => (
+                    <Link
+                      key={link.href}
+                      href={link.href}
+                      className="text-navy/70 hover:text-navy text-sm underline underline-offset-2 px-1"
+                    >
+                      {link.label}
+                    </Link>
+                  ))}
                 </div>
               </div>
             </div>
