@@ -34,7 +34,7 @@ const sections: { title: string; items: { q: string; a: React.ReactNode }[] }[] 
     items: [
       {
         q: "What's free and what's Premium?",
-        a: "Free: recording every night, the morning summary, and one moment to play each night. Your first full night (3 hours or more) is completely unlocked. Premium: every moment of every night, the full-night player, Compare nights and Insights.",
+        a: "Free: recording every night, the morning summary, and the first 3 sounds of each night to play. Your first full night (3 hours or more) is completely unlocked. Premium: every moment of every night, the full-night player, Compare nights and Insights.",
       },
       {
         q: "How does the free trial work?",
