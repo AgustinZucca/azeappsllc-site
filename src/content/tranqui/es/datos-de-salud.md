@@ -2,7 +2,7 @@
 title: "Política de Privacidad de"
 titleAccent: "Datos de Salud del Consumidor"
 effectiveDate: "2026-08-11"
-lastUpdated: "2026-08-11"
+lastUpdated: "2026-12-09"
 seoTitle: "Política de Privacidad de Datos de Salud del Consumidor — Tranqui"
 seoDescription: "Cómo Tranqui maneja los datos de salud del consumidor bajo la My Health My Data Act de Washington y la Nevada SB 370."
 locale: "es"
@@ -48,7 +48,7 @@ Hay tres fuentes, y las tres eres tú:
 - **Automáticamente desde la app**, a medida que la usas: qué ejercicios y pantallas abres.
 - **De nosotros**, en el sentido de que las inferencias descritas en la Sección 2 las extraemos nosotros de lo que nos contaste y registraste.
 
-Nadie más nos envía datos de salud sobre ti. No compramos datos de salud del consumidor, no los obtenemos de intermediarios de datos y no los recibimos de ningún prestador de salud, aseguradora ni socio publicitario. La Sección 3.3 de la Política de Privacidad enumera a todos los terceros que nos envían algo — Apple, RevenueCat, Supabase y AppsFlyer — y lo que envían es información de inicio de sesión, de suscripción y de atribución publicitaria. Nada de eso son datos de salud.
+Nadie más nos envía datos de salud sobre ti. No compramos datos de salud del consumidor, no los obtenemos de intermediarios de datos y no los recibimos de ningún prestador de salud, aseguradora ni socio publicitario. La Sección 3.3 de la Política de Privacidad enumera a todos los terceros que nos envían algo — Apple, Google si inicias sesión con Google, RevenueCat y Supabase — y lo que envían es información de inicio de sesión y de suscripción. Nada de eso son datos de salud.
 
 ## 4. Para qué los recopilamos
 
@@ -93,8 +93,10 @@ Nuestro proveedor de correo transporta únicamente lo que pongas en un correo di
 Nadie más los recibe:
 
 - **Apple** recibe información de facturación, de suscripción y de inicio de sesión. Nunca recibe el contenido de tu diario y, como Tranqui no se conecta con Salud de Apple ni con ningún otro servicio de salud a nivel del dispositivo, tampoco le llega ningún dato de salud por esa vía.
-- **RevenueCat** recibe el estado de tu suscripción y un identificador de dispositivo. Ningún dato de salud.
-- **Meta, TikTok, Google y AppsFlyer** nunca los reciben. La Sección 8 de la Política de Privacidad detalla exactamente qué reciben, y la Sección 6 de abajo explica lo único de ese arreglo que queremos que puedas juzgar por tu cuenta.
+- **Google**, solo si eliges iniciar sesión con Google, maneja el ID de tu cuenta de Google, tu dirección de correo y tu nombre para que puedas iniciar sesión. Ningún dato de salud.
+- **RevenueCat** recibe el estado de tu suscripción y de tus compras, los identificadores de transacción de Apple, identificadores de dispositivo, el ID anónimo de la app de Meta, tu dirección IP y tu país, tu respuesta a "¿Cómo conociste Tranqui?", y un código de creador y el nombre del creador si ingresaste uno. Ningún dato de salud.
+- **Sentry** recibe informes de fallos y errores: el error, el modelo del dispositivo, la versión del sistema operativo y la versión de la app. Ningún ID de usuario, dirección IP ni nada de lo que escribes. Ningún dato de salud.
+- **Meta** nunca los recibe. La Sección 8 de la Política de Privacidad detalla exactamente qué recibe Meta, y la Sección 6 de abajo explica lo único de ese arreglo que queremos que puedas juzgar por tu cuenta.
 - **Filiales.** No compartimos datos de salud del consumidor con ninguna filial, subsidiaria ni empresa matriz.
 - **Compradores.** No vendemos datos de salud del consumidor, así que no hay ninguna lista de compradores que darte.
 
@@ -118,7 +120,7 @@ Esos cuatro compromisos son absolutos y se aplican a todos los usuarios de Tranq
 
 **No podríamos operar un geocerco aunque quisiéramos.** Tranqui no recopila ubicación precisa ni GPS. Lo más cercano que tenemos es la ciudad o región aproximada que implica una dirección IP, y no la usamos para identificar a nadie cerca de un establecimiento de salud, ni para ninguna finalidad más allá de mostrar contenido adecuado a tu región y prevenir fraudes.
 
-Hay algo sobre lo que queremos ser precisos, porque es exactamente lo que un documento como este suele pasar por alto. Anunciamos Tranqui en Meta, TikTok y Google y, para medir si esa publicidad funciona, esos socios y AppsFlyer reciben identificadores de dispositivo y de publicidad — el identificador de publicidad solo cuando otorgaste el permiso de App Tracking Transparency —, una dirección IP, información básica del dispositivo y cuatro eventos de ciclo de vida de la app: instalación, apertura, sesión, registro de cuenta, inicio de suscripción o prueba gratuita y compra. Esos eventos dicen que una app de Tranqui se instaló y se abrió en un dispositivo. Nunca llevan un estado de ánimo, una emoción, una reflexión, un tema, una respuesta que hayas dado al crear tu cuenta ni ningún registro de lo que haces dentro de la app: en Tranqui no existe ningún evento que pudiera hacerlo. No tratamos el mero hecho de una instalación como un dato de salud del consumidor, y te lo contamos en lugar de dejar que lo deduzcas. La Sección 8 de la Política de Privacidad detalla con precisión qué reciben esos socios, y la Sección 9 de la Política de Privacidad te dice cómo detenerlo.
+Hay algo sobre lo que queremos ser precisos, porque es exactamente lo que un documento como este suele pasar por alto. Anunciamos Tranqui en Meta y, para medir si esa publicidad funciona, Meta recibe identificadores de dispositivo y de publicidad — el identificador de publicidad solo cuando otorgaste el permiso de App Tracking Transparency —, una dirección IP, información del dispositivo y once eventos de la app: instalación, apertura de la app, sesión, inicio de la configuración, configuración completada, pantalla de suscripción vista, registro de cuenta, inicio de prueba, compra, conversión de la prueba y renovación, incluido su valor. Los eventos de prueba y de compra le llegan a Meta a través de RevenueCat, nuestro proveedor de suscripciones. Esos eventos dicen que Tranqui se instaló y se abrió en un dispositivo, que la configuración se inició o se completó, que se mostró la pantalla de suscripción, y que se creó una cuenta, se inició una prueba o se hizo una compra. Nunca llevan un curso, un estado de ánimo, una emoción, una reflexión, un tema, una respuesta que hayas dado al crear tu cuenta ni ningún otro registro de lo que haces dentro de la app: en Tranqui no existe ningún evento que pudiera hacerlo. No tratamos el mero hecho de una instalación como un dato de salud del consumidor, y te lo contamos en lugar de dejar que lo deduzcas. La Sección 8 de la Política de Privacidad detalla con precisión qué recibe Meta, y la Sección 9 de la Política de Privacidad te dice cómo detenerlo.
 
 ## 7. Tus derechos
 
@@ -128,20 +130,20 @@ Las leyes de Washington y Nevada te dan los derechos de abajo sobre tus datos de
 
 **Acceder a ellos.** Puedes pedir una copia de los datos de salud del consumidor que tenemos sobre ti. Te la entregamos en un formato estructurado y legible por máquina que puedes llevarte a otra parte.
 
-**Eliminarlos.** Puedes pedirnos que eliminemos tus datos de salud del consumidor, y puedes elegir si eso significa solo el contenido de tu diario y tus respuestas iniciales, o tu cuenta entera y todo lo que hay en ella — dinos cuál. Empezamos la eliminación de inmediato y la terminamos dentro de los 30 días. Las copias de seguridad no se pueden editar una por una, así que el contenido eliminado puede persistir en una copia de seguridad cifrada hasta que esa copia venza, lo que no lleva más de 90 días; durante esa ventana la copia no se usa para ningún fin salvo restaurar el servicio después de una falla.
+**Eliminarlos.** Puedes eliminar tu cuenta entera dentro de la app — Perfil y luego Eliminar cuenta. También puedes pedirnos que eliminemos tus datos de salud del consumidor, y puedes elegir si eso significa solo el contenido de tu diario y tus respuestas iniciales, o tu cuenta entera y todo lo que hay en ella — dinos cuál. Empezamos la eliminación de inmediato y la terminamos dentro de los 30 días. Las copias de seguridad no se pueden editar una por una, así que el contenido eliminado puede persistir en una copia de seguridad cifrada hasta que esa copia venza, lo que no lleva más de 90 días; durante esa ventana la copia no se usa para ningún fin salvo restaurar el servicio después de una falla.
 
 Hay dos límites, y preferimos decírtelos antes de que los descubras:
 
 - **Correo de soporte.** Fuera de esas copias de seguridad, y de cualquier correo de soporte en el que hayas elegido incluir una entrada, no hay ningún otro lugar donde estén estos datos. Si pegaste una entrada en un mensaje dirigido a nosotros y quieres que esa copia también desaparezca, dínoslo y eliminaremos la correspondencia en lugar de conservarla los tres años de la Sección 4.
 - **Actividad de bienestar dentro de la app.** La eliminación en 30 días cubre las respuestas que diste al crear tu cuenta, tus estados de ánimo, emociones, reflexiones y las inferencias extraídas de ellas — todo lo que está atado a tu cuenta. No alcanza a la actividad de bienestar dentro de la app descrita en la Sección 2. Esos registros se guardan como datos de analítica con el plazo fijo de 26 meses de la Sección 4, y un pedido de eliminación no lo acorta. No contienen el contenido de ninguna entrada, solo que se abrió una pantalla o un ejercicio, y nunca se comparten con un socio publicitario o de atribución. Te decimos dónde se detiene la eliminación en lugar de dejar que supongas que llega más lejos de lo que llega.
 
-**Retirar tu consentimiento.** Das tu consentimiento a que recopilemos estos datos cuando respondes las preguntas iniciales, registras un estado de ánimo o escribes una reflexión. Puedes retirarlo en cualquier momento escribiéndonos para que eliminemos el contenido de tu diario y tus respuestas iniciales, o tu cuenta entera. Retirar el consentimiento no deshace el tratamiento que hicimos antes del retiro. Queremos ser francos contigo sobre un límite: si sigues usando Tranqui después de retirarlo, registrar un nuevo estado de ánimo o escribir una nueva reflexión es un consentimiento nuevo para esa entrada nueva — no tenemos forma de mantener la app funcionando y a la vez negarnos a guardar lo que pones en ella. Si quieres que la recopilación se detenga definitivamente, pídenos que eliminemos la cuenta.
+**Retirar tu consentimiento.** Antes de que empiece la configuración, la app te pide tu consentimiento para recopilar estos datos en una pantalla propia, con dos opciones: «Acepto y continúo» y «No acepto». Si no aceptas, la app se cierra y la configuración no empieza. Tu respuesta queda registrada en tu cuenta. Puedes retirar ese consentimiento en cualquier momento escribiéndonos para que eliminemos el contenido de tu diario y tus respuestas iniciales, o eliminando tu cuenta entera en la app o por correo. Retirar el consentimiento no deshace el tratamiento que hicimos antes del retiro. Queremos ser francos contigo sobre un límite: si sigues usando Tranqui después de retirarlo, registrar un nuevo estado de ánimo o escribir una nueva reflexión es un consentimiento nuevo para esa entrada nueva — no tenemos forma de mantener la app funcionando y a la vez negarnos a guardar lo que pones en ella. Si quieres que la recopilación se detenga definitivamente, pídenos que eliminemos la cuenta.
 
 **No sufrir represalias.** No te vamos a negar el servicio, ni cobrarte un precio distinto, ni darte un nivel de servicio inferior por haber ejercido cualquiera de estos derechos.
 
-**Apelar un rechazo.** Si rechazamos alguno de estos pedidos, te diremos por escrito por qué. Puedes apelar respondiendo a ese mensaje o escribiendo a [privacidad@apptranqui.com](mailto:privacidad@apptranqui.com) con la palabra "apelación" en el asunto. Revisaremos la decisión de nuevo en lugar de repetirla, y responderemos dentro de los 45 días con nuestra conclusión y sus fundamentos.
+**Apelar un rechazo.** Si rechazamos alguno de estos pedidos, te diremos por escrito por qué. Puedes apelar respondiendo a ese mensaje o escribiendo a [privacidad@azeappsllc.com](mailto:privacidad@azeappsllc.com) con la palabra "apelación" en el asunto. Revisaremos la decisión de nuevo en lugar de repetirla, y responderemos dentro de los 45 días con nuestra conclusión y sus fundamentos.
 
-**Cómo ejercer cualquiera de ellos.** Escribe a [privacidad@apptranqui.com](mailto:privacidad@apptranqui.com). Dinos qué derecho quieres ejercer; no necesitas usar ninguna redacción en particular, y alcanza con un mensaje desde la dirección de correo de tu cuenta para empezar. También puedes usar un agente autorizado, en cuyo caso le pediremos al agente prueba de tu autorización y podemos pedirte a ti que la confirmes directamente.
+**Cómo ejercer cualquiera de ellos.** Escribe a [privacidad@azeappsllc.com](mailto:privacidad@azeappsllc.com). Dinos qué derecho quieres ejercer; no necesitas usar ninguna redacción en particular, y alcanza con un mensaje desde la dirección de correo de tu cuenta para empezar. También puedes usar un agente autorizado, en cuyo caso le pediremos al agente prueba de tu autorización y podemos pedirte a ti que la confirmes directamente.
 
 **Verificación de identidad.** Antes de dar curso a un pedido de confirmación, acceso o eliminación, necesitamos tener certeza de que eres quien dices ser — entregarle el diario de alguien a un impostor sería una falla de privacidad peor que cualquiera que esta política intente prevenir. Normalmente te verificamos confirmando que controlas la dirección de correo electrónico de la cuenta. No pediremos más información de la que la verificación realmente necesita, y no usaremos nada de lo que envíes para verificarte con ningún otro fin.
 
@@ -155,7 +157,7 @@ Hay dos límites, y preferimos decírtelos antes de que los descubras:
 >
 > 229 West Ash Street, Lombard, IL 60148
 >
-> Pedidos sobre datos de salud del consumidor: [privacidad@apptranqui.com](mailto:privacidad@apptranqui.com)
+> Pedidos sobre datos de salud del consumidor: [privacidad@azeappsllc.com](mailto:privacidad@azeappsllc.com)
 
 El correo electrónico es la vía para todos los derechos de la Sección 7. Una persona lee esa dirección y actúa sobre lo que llega ahí.
 

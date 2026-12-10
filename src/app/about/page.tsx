@@ -31,10 +31,10 @@ export default function About() {
           <p className="text-navy/70">
             Have a question or want to work with us? Reach out at{" "}
             <a
-              href="mailto:admin@apptranqui.com"
+              href="mailto:admin@azeappsllc.com"
               className="text-navy underline hover:text-navy-light transition-colors"
             >
-              admin@apptranqui.com
+              admin@azeappsllc.com
             </a>
           </p>
         </div>

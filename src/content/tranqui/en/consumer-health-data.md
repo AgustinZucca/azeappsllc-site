@@ -2,7 +2,7 @@
 title: "Consumer Health Data"
 titleAccent: "Privacy Policy"
 effectiveDate: "2026-08-11"
-lastUpdated: "2026-08-11"
+lastUpdated: "2026-12-09"
 seoTitle: "Consumer Health Data Privacy Policy — Tranqui"
 seoDescription: "How Tranqui handles consumer health data under Washington's My Health My Data Act and Nevada SB 370."
 locale: "en"
@@ -48,7 +48,7 @@ There are three sources, and all three are you:
 - **Automatically from the app**, as you use it — which exercises and screens you open.
 - **From us**, in the sense that the inferences described in Section 2 are drawn by us from what you told us and logged.
 
-Nobody else sends us health data about you. We do not buy consumer health data, we do not obtain it from data brokers, and we do not receive it from any health care provider, insurer, or advertising partner. Section 3.3 of the Privacy Policy lists every third party that sends us anything at all — Apple, RevenueCat, Supabase, and AppsFlyer — and what they send is sign-in, subscription, and advertising attribution information. None of it is health data.
+Nobody else sends us health data about you. We do not buy consumer health data, we do not obtain it from data brokers, and we do not receive it from any health care provider, insurer, or advertising partner. Section 3.3 of the Privacy Policy lists every third party that sends us anything at all — Apple, Google if you sign in with it, RevenueCat, and Supabase — and what they send is sign-in and subscription information. None of it is health data.
 
 ## 4. Why we collect it
 
@@ -93,8 +93,10 @@ Our email provider only ever carries what you put in an email to us, so please d
 Nobody else receives it:
 
 - **Apple** receives billing, subscription, and sign-in information. It never receives your journal content, and because Tranqui does not connect to Apple Health or any other device-level health service, no health data reaches Apple that way either.
-- **RevenueCat** receives your subscription status and a device identifier. No health data.
-- **Meta, TikTok, Google, and AppsFlyer** never receive it. Section 8 of the Privacy Policy lists exactly what they do receive, and Section 6 below explains the one thing about that arrangement we want you to be able to judge for yourself.
+- **Google**, only if you choose Google sign-in, handles your Google account ID, email address, and name to sign you in. No health data.
+- **RevenueCat** receives your subscription and purchase status, Apple transaction identifiers, device identifiers, Meta's anonymous app ID, your IP address and country, your answer to "How did you hear about Tranqui?", and a creator code and creator name if you entered one. No health data.
+- **Sentry** receives crash and error reports: the error, the device model, operating system version, and app version. No user ID, IP address, or anything you write. No health data.
+- **Meta** never receives it. Section 8 of the Privacy Policy lists exactly what Meta does receive, and Section 6 below explains the one thing about that arrangement we want you to be able to judge for yourself.
 - **Affiliates.** We do not share consumer health data with any affiliate, subsidiary, or parent company.
 - **Purchasers.** We do not sell consumer health data, so there is no list of purchasers to give you.
 
@@ -118,7 +120,7 @@ Those four commitments are absolute, and they apply to every Tranqui user, not o
 
 **We could not run a geofence even if we wanted to.** Tranqui does not collect precise or GPS location. The nearest thing we have is the approximate city or region implied by an IP address, and we do not use it to identify anyone near a health care facility, or for any purpose beyond showing region-appropriate content and preventing fraud.
 
-There is one thing we want to be precise about, because it is exactly what a document like this usually glosses over. We advertise Tranqui on Meta, TikTok, and Google, and to measure whether that advertising works, those partners and AppsFlyer receive device and advertising identifiers — the advertising identifier only where you granted App Tracking Transparency permission — an IP address, basic device information, and four app lifecycle events: install, open, session, account registration, subscription or trial start, and purchase. Those events say that a Tranqui app was installed and opened on a device. They never carry a mood, an emotion, a reflection, a topic, an answer you gave when you set up your account, or any record of what you do inside the app — there is no event in Tranqui that could. We do not treat the bare fact of an install as consumer health data, and we are telling you it happens rather than leaving you to work it out. Section 8 of the Privacy Policy lists precisely what those partners receive, and Section 9 of the Privacy Policy tells you how to stop it.
+There is one thing we want to be precise about, because it is exactly what a document like this usually glosses over. We advertise Tranqui on Meta, and to measure whether that advertising works, Meta receives device and advertising identifiers — the advertising identifier only where you granted App Tracking Transparency permission — an IP address, device information, and eleven app events: install, app open, session, onboarding started, onboarding completed, paywall viewed, account registration, trial start, purchase, trial conversion and renewal, including value. The trial and purchase events reach Meta through RevenueCat, our subscription provider. Those events say that Tranqui was installed and opened on a device, that setup was started or finished, that the subscription screen was shown, and that an account, trial, or purchase was made. They never carry a course, a mood, an emotion, a reflection, a topic, an answer you gave when you set up your account, or any other record of what you do inside the app — there is no event in Tranqui that could. We do not treat the bare fact of an install as consumer health data, and we are telling you it happens rather than leaving you to work it out. Section 8 of the Privacy Policy lists precisely what Meta receives, and Section 9 of the Privacy Policy tells you how to stop it.
 
 ## 7. Your rights
 
@@ -128,20 +130,20 @@ Washington and Nevada law give you the rights below over your consumer health da
 
 **Access it.** You can ask for a copy of the consumer health data we hold about you. We provide it in a structured, machine-readable format that you can take elsewhere.
 
-**Delete it.** You can ask us to delete your consumer health data, and you can choose whether that means your journal content and setup answers only, or your whole account and everything in it — tell us which. We begin deletion immediately and complete it within 30 days. Backups are not individually editable, so deleted content can persist in an encrypted backup until that backup ages out, which takes no more than 90 days; during that window the backup is used for nothing except restoring the service after a failure.
+**Delete it.** You can delete your whole account inside the app — Profile, then Delete account. You can also ask us to delete your consumer health data, and you can choose whether that means your journal content and setup answers only, or your whole account and everything in it — tell us which. We begin deletion immediately and complete it within 30 days. Backups are not individually editable, so deleted content can persist in an encrypted backup until that backup ages out, which takes no more than 90 days; during that window the backup is used for nothing except restoring the service after a failure.
 
 Two limits on that, both of which we would rather state than have you discover:
 
 - **Support email.** Apart from those backups, and any support email in which you chose to include an entry, there is nowhere else this data sits. If you have pasted an entry into a message to us and want that copy gone as well, tell us and we will delete the correspondence rather than hold it for the three years in Section 4.
 - **In-app wellness activity.** The 30-day deletion covers the answers you gave when you set up your account, your moods, emotions, reflections, and the inferences drawn from them — everything tied to your account. It does not reach the in-app wellness activity described in Section 2. Those records are held as analytics data on the fixed 26-month clock in Section 4, and a deletion request does not shorten it. They contain no entry content, only that a screen or exercise was opened, and they are never shared with an advertising or attribution partner. We are telling you where the deletion stops instead of letting you assume it goes further than it does.
 
-**Withdraw your consent.** You consent to our collection of this data when you answer the setup questions, log a mood, or write a reflection. You can withdraw that consent at any time by emailing us and asking us to delete your journal content and setup answers, or your whole account. Withdrawing consent does not undo processing we carried out before you withdrew it. We should be straight with you about one limit: if you keep using Tranqui after withdrawing, logging a new mood or writing a new reflection is a fresh consent for that new entry — we have no way to keep the app running while refusing to store what you put into it. If you want the collection to stop for good, ask us to delete the account.
+**Withdraw your consent.** Before setup begins, the app asks for your consent to collect this data on a screen of its own, with two choices: "I agree and continue" and "I do not agree". If you do not agree, the app closes and setup does not begin. Your answer is recorded on your account. You can withdraw that consent at any time by emailing us and asking us to delete your journal content and setup answers, or by deleting your whole account in the app or by email. Withdrawing consent does not undo processing we carried out before you withdrew it. We should be straight with you about one limit: if you keep using Tranqui after withdrawing, logging a new mood or writing a new reflection is a fresh consent for that new entry — we have no way to keep the app running while refusing to store what you put into it. If you want the collection to stop for good, ask us to delete the account.
 
 **Be free of retaliation.** We will not deny you service, charge you a different price, or give you a lower level of service because you exercised any of these rights.
 
-**Appeal a refusal.** If we refuse one of these requests, we will tell you why in writing. You may appeal by replying to that message or by writing to [privacidad@apptranqui.com](mailto:privacidad@apptranqui.com) with the word "appeal" in the subject line. We will review the decision afresh rather than restate it, and respond within 45 days with our conclusion and the reasons for it.
+**Appeal a refusal.** If we refuse one of these requests, we will tell you why in writing. You may appeal by replying to that message or by writing to [privacidad@azeappsllc.com](mailto:privacidad@azeappsllc.com) with the word "appeal" in the subject line. We will review the decision afresh rather than restate it, and respond within 45 days with our conclusion and the reasons for it.
 
-**How to exercise any of them.** Email [privacidad@apptranqui.com](mailto:privacidad@apptranqui.com). Tell us which right you want to exercise; you do not need any particular wording, and a message from the address on your account is enough to start. You may also use an authorized agent, in which case we will ask the agent for proof of your authorization and may ask you to confirm it directly.
+**How to exercise any of them.** Email [privacidad@azeappsllc.com](mailto:privacidad@azeappsllc.com). Tell us which right you want to exercise; you do not need any particular wording, and a message from the address on your account is enough to start. You may also use an authorized agent, in which case we will ask the agent for proof of your authorization and may ask you to confirm it directly.
 
 **Identity verification.** Before we act on a request to confirm, access, or delete, we need to be confident you are who you say you are — releasing someone's journal to an impostor would be a worse privacy failure than any this policy is trying to prevent. Normally we verify you by confirming that you control the email address on the account. We will not ask for more information than the verification actually needs, and we will not use anything you send for verification for any other purpose.
 
@@ -155,7 +157,7 @@ Two limits on that, both of which we would rather state than have you discover:
 >
 > 229 West Ash Street, Lombard, IL 60148
 >
-> Consumer health data requests: [privacidad@apptranqui.com](mailto:privacidad@apptranqui.com)
+> Consumer health data requests: [privacidad@azeappsllc.com](mailto:privacidad@azeappsllc.com)
 
 Email is the route for every right in Section 7. A person reads that address and acts on what arrives there.
 

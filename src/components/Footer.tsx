@@ -20,10 +20,10 @@ export default function Footer() {
             </Link>
           </div>
           <a
-            href="mailto:admin@apptranqui.com"
+            href="mailto:admin@azeappsllc.com"
             className="text-navy/70 hover:text-navy text-sm transition-colors"
           >
-            admin@apptranqui.com
+            admin@azeappsllc.com
           </a>
         </div>
       </div>

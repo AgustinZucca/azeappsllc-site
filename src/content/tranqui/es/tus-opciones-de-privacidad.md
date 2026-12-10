@@ -2,7 +2,7 @@
 title: "Tus opciones de"
 titleAccent: "Privacidad"
 effectiveDate: "2026-08-11"
-lastUpdated: "2026-08-11"
+lastUpdated: "2026-12-09"
 seoTitle: "Tus opciones de privacidad — Tranqui"
 seoDescription: "Cómo excluirte de la venta y del compartir de tu información personal en Tranqui, cómo limitar el uso de tu información personal sensible y qué es lo que nunca compartimos con nadie."
 locale: "es"
@@ -15,12 +15,12 @@ Es corta a propósito. Si solo quieres las acciones concretas, están en la Secc
 
 ## 1. Qué significan aquí "venta" y "compartir"
 
-Anunciamos Tranqui en Meta, TikTok y Google. Para saber si esa publicidad funciona, esos socios y AppsFlyer, nuestro proveedor de atribución, reciben:
+Anunciamos Tranqui en Meta. Para saber si esa publicidad funciona, Meta recibe:
 
-- un identificador de dispositivo y el identificador de publicidad que Apple asigna a tu dispositivo, pero solo si otorgaste el permiso de App Tracking Transparency;
+- identificadores de dispositivo — el ID anónimo de la app de Meta y el identificador para proveedores que asigna Apple — y el identificador de publicidad que Apple asigna a tu dispositivo, pero solo si otorgaste el permiso de App Tracking Transparency;
 - tu dirección IP, que implica una ciudad o región aproximada;
-- el modelo del dispositivo, la versión del sistema operativo y la versión de la app que su software transmite con cualquier solicitud de red;
-- cuatro eventos de ciclo de vida de la app: instalación, apertura, sesión, registro de cuenta, inicio de suscripción o prueba gratuita y compra, incluido su valor.
+- el modelo del dispositivo, la versión del sistema operativo, la versión de la app, el idioma y la región, la zona horaria, el nombre del operador, el tamaño de pantalla y detalles técnicos similares que el software de Meta adjunta a las solicitudes que hace;
+- once eventos de la app: instalación, apertura de la app, sesión, inicio de la configuración, configuración completada, pantalla de suscripción vista, registro de cuenta, inicio de prueba, compra, conversión de la prueba y renovación, incluido su valor. Los eventos de prueba y de compra le llegan a Meta a través de RevenueCat, nuestro proveedor de suscripciones.
 
 Bajo la California Consumer Privacy Act, modificada por la California Privacy Rights Act, y bajo varias otras leyes estatales de privacidad, entregarle un identificador a un socio publicitario para que mida una campaña cuenta como una "venta" o un "compartir", aunque no cambie dinero de manos y aunque nunca se incluya nada de lo que escribes. Es un término legal, no la descripción de una transacción en efectivo. Nunca hemos vendido información personal por dinero, y no tenemos intención de hacerlo.
 
@@ -30,13 +30,15 @@ Eso es todo lo que esta página te permite desactivar. La Sección 8 de la Polí
 
 > Las entradas de tu diario, los estados de ánimo y las emociones que registras, las reflexiones que escribes y las respuestas que diste al crear tu cuenta nunca se venden, nunca se comparten con ningún socio publicitario y nunca se usan para entrenar ningún modelo de inteligencia artificial. Ni ahora, ni aunque no hagas nada.
 
-Lo mismo vale para tu dirección de correo electrónico, tu nombre, tu ID de cuenta, los temas sobre los que escribes, cualquier inferencia que extraigamos de tus entradas o de tus respuestas iniciales y el registro de qué pantallas abres y qué funciones usas dentro de la app. Nada de eso llega a Meta, TikTok, Google ni AppsFlyer. Ningún evento que llegue a esos socios podría transportarlo, y por eso esto es un hecho de diseño y no una promesa sobre nuestra buena voluntad.
+Lo mismo vale para tu dirección de correo electrónico, tu nombre, tu ID de cuenta, los temas sobre los que escribes, cualquier inferencia que extraigamos de tus entradas o de tus respuestas iniciales y, fuera de los eventos enumerados en la Sección 1, el registro de qué pantallas abres y qué funciones usas dentro de la app. Nada de eso llega a Meta. Ningún evento que llegue a Meta podría transportarlo, y por eso esto es un hecho de diseño y no una promesa sobre nuestra buena voluntad.
 
 Excluirte, como se explica más abajo, no cambia nada de esta sección. Ya es así.
 
+<!-- TODO(owner) D2: this page describes email as the only opt-out route. If the app adds an in-app switch for ad measurement, update Sections 3 and 4. -->
+
 ## 3. Cómo excluirte
 
-**Escribe a [privacidad@apptranqui.com](mailto:privacidad@apptranqui.com) y di que quieres excluirte de la venta y del compartir de tu información personal.** Ese es todo el pedido. No necesitas ninguna redacción en particular, y no necesitas una cuenta: no te vamos a pedir que crees una.
+**Escribe a [privacidad@azeappsllc.com](mailto:privacidad@azeappsllc.com) y di que quieres excluirte de la venta y del compartir de tu información personal.** Ese es todo el pedido. No necesitas ninguna redacción en particular, y no necesitas una cuenta: no te vamos a pedir que crees una.
 
 Ayuda que incluyas la dirección de correo de tu cuenta de Tranqui, para que podamos aplicar la exclusión a la cuenta correcta. Si no tienes cuenta, dilo y registramos el pedido igual.
 
@@ -48,7 +50,7 @@ Hay además dos controles del dispositivo que tienen efecto de inmediato, sin ni
 
 <div class="callout-warning">
 
-Rechazar App Tracking Transparency detiene específicamente el identificador de publicidad. No detiene el resto. Tu identificador de dispositivo, tu dirección IP, el modelo del dispositivo, la versión del sistema operativo, la versión de la app y los eventos de instalación, apertura, sesión, registro de cuenta, inicio de suscripción o prueba gratuita y compra siguen fluyendo hacia nuestros socios publicitarios hasta que te excluyas por correo. Los dos no son equivalentes, y preferimos decirlo antes que dejar que supongas lo contrario.
+Rechazar App Tracking Transparency detiene específicamente el identificador de publicidad. No detiene el resto. Tus identificadores de dispositivo, tu dirección IP, los detalles del dispositivo y los eventos de la app enumerados en la Sección 1 siguen fluyendo hacia Meta hasta que te excluyas por correo. Los dos no son equivalentes, y preferimos decirlo antes que dejar que supongas lo contrario.
 
 </div>
 
@@ -60,7 +62,7 @@ En Tranqui, tu información personal sensible son los estados de ánimo y las em
 
 Nada de eso se vende jamás, ni se comparte jamás con un socio publicitario, ni se usa jamás para entrenar un modelo de inteligencia artificial. Eso ya es así y la Sección 2 lo dice. Para lo que **sí** se usa es para operar la app, mostrarte tu propio historial y elegir qué ejercicios, consignas y material educativo te ofrece la app.
 
-**Para limitar ese uso, escribe a [privacidad@apptranqui.com](mailto:privacidad@apptranqui.com) y di que quieres limitar nuestro uso de tu información personal sensible.** Ese es todo el pedido; no hace falta ninguna redacción en particular. Una persona lo lee y lo aplica.
+**Para limitar ese uso, escribe a [privacidad@azeappsllc.com](mailto:privacidad@azeappsllc.com) y di que quieres limitar nuestro uso de tu información personal sensible.** Ese es todo el pedido; no hace falta ninguna redacción en particular. Una persona lo lee y lo aplica.
 
 Entonces vamos a restringir nuestro uso del contenido de tu diario y de tus respuestas iniciales a almacenarlos y volver a mostrártelos. La app deja de personalizar qué ejercicios y consignas te ofrece, y te muestra el mismo contenido que a todos los demás. Nada más de tu cuenta cambia, y el precio es el mismo. La Sección 15.1 de la [Política de Privacidad](/privacidad) formula este derecho por completo.
 
@@ -78,7 +80,7 @@ No te pedimos que confirmes la señal y no la pasamos por alto. Si alguna vez ag
 
 Estos son ajustes de tu dispositivo, no ajustes de Tranqui. Tienen efecto de inmediato y alcanzan a más que solo a nosotros.
 
-- **Configuración > Privacidad y seguridad > Rastreo.** Busca Tranqui en la lista y desactívalo, o desactiva "Permitir que las apps soliciten rastrear" para negarle el identificador de publicidad a todas las apps del dispositivo a la vez. Apple entonces no nos entrega el identificador ni a nosotros ni a nuestros socios, y no intentamos sortear eso de ninguna manera.
+- **Configuración > Privacidad y seguridad > Rastreo.** Busca Tranqui en la lista y desactívalo, o desactiva "Permitir que las apps soliciten rastrear" para negarle el identificador de publicidad a todas las apps del dispositivo a la vez. Apple entonces no nos entrega el identificador ni a nosotros ni a Meta, y no intentamos sortear eso de ninguna manera.
 - **Borrar el identificador de publicidad.** Las versiones actuales de iOS no tienen un botón aparte para restablecerlo. Lo que lo borra es desactivar "Permitir que las apps soliciten rastrear": a partir de ahí iOS devuelve una cadena de ceros a cualquier app que lo pida, incluida la nuestra. Esa es la manera, a nivel del dispositivo, de cortar de ahí en adelante el vínculo entre tu dispositivo y cualquier perfil publicitario construido sobre ese identificador. Detiene la asociación futura; no borra un perfil que ya se haya construido.
 - **Configuración > Privacidad y seguridad > Publicidad de Apple.** Desactiva "Anuncios personalizados" para que Apple deje de usar tu actividad en la App Store para segmentar publicidad. Este tiene que ver con Apple y no con nosotros, pero vale la pena conocerlo.
 
@@ -88,7 +90,7 @@ Ninguno de estos detiene el resto de lo que enumera la Sección 1. Solo lo hace 
 
 Otra persona puede presentar un pedido en tu nombre: un familiar, un abogado o un servicio de privacidad.
 
-Pídele a tu agente que escriba a [privacidad@apptranqui.com](mailto:privacidad@apptranqui.com) desde su propia dirección e incluya:
+Pídele a tu agente que escriba a [privacidad@azeappsllc.com](mailto:privacidad@azeappsllc.com) desde su propia dirección e incluya:
 
 - tu nombre y la dirección de correo de tu cuenta de Tranqui;
 - qué quieres que se haga: exclusión, limitación del uso de la información personal sensible, acceso, corrección, eliminación o portabilidad;

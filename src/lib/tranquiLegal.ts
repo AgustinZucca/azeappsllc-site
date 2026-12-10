@@ -69,7 +69,8 @@ export function getTranquiLegalDoc(locale: Locale, slug: string): LegalDoc | nul
     seoDescription: data.seoDescription,
     effectiveDate: data.effectiveDate,
     lastUpdated: data.lastUpdated,
-    html: marked.parse(rewriteLinks(body), { async: false, gfm: true }),
+    // HTML comments hold owner notes (TODO(owner)); never ship them in the page.
+    html: marked.parse(rewriteLinks(body.replace(/<!--[\s\S]*?-->\n*/g, "")), { async: false, gfm: true }),
     alternateHref: tranquiLegalHref(other, docs[data.pathKey][other]),
   };
 }

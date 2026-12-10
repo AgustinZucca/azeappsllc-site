@@ -2,7 +2,7 @@
 title: "Términos y"
 titleAccent: "Condiciones"
 effectiveDate: "2026-08-11"
-lastUpdated: "2026-08-11"
+lastUpdated: "2026-12-09"
 seoTitle: "Términos y Condiciones — Tranqui"
 seoDescription: "El acuerdo entre tú y AZEApps LLC para usar Tranqui, incluidos los términos de suscripción y cancelación, los descargos de responsabilidad y el arbitraje vinculante."
 locale: "es"
@@ -17,11 +17,11 @@ pathKey: "/terminos"
 
 Tranqui es una app para manejar el estrés y entender tus emociones. Estos Términos son el acuerdo entre tú y AZEApps LLC, la empresa que la opera. Establecen qué puedes esperar de nosotros, qué esperamos de ti y qué pasa cuando algo sale mal.
 
-Tratamos de escribirlos en lenguaje claro. Donde la ley nos obliga a usar un término técnico, decimos qué significa. Si algo aquí no queda claro, escríbenos a [legal@apptranqui.com](mailto:legal@apptranqui.com) y te lo explicamos.
+Tratamos de escribirlos en lenguaje claro. Donde la ley nos obliga a usar un término técnico, decimos qué significa. Si algo aquí no queda claro, escríbenos a [legal@azeappsllc.com](mailto:legal@azeappsllc.com) y te lo explicamos.
 
 ## 1. Aceptación de estos términos
 
-Tranqui es operada por AZEApps LLC, una sociedad de responsabilidad limitada (LLC) de Illinois. En estos Términos, "Tranqui" y "nosotros" significan AZEApps LLC, y "tú" significa la persona que usa la app. "Los Servicios" significa la app móvil de Tranqui, el sitio web apptranqui.com y cualquier otra cosa que ofrezcamos que enlace a estos Términos.
+Tranqui es operada por AZEApps LLC, una sociedad de responsabilidad limitada (LLC) de Illinois. En estos Términos, "Tranqui" y "nosotros" significan AZEApps LLC, y "tú" significa la persona que usa la app. "Los Servicios" significa la app móvil de Tranqui, las páginas de Tranqui en el sitio web azeappsllc.com y cualquier otra cosa que ofrezcamos que enlace a estos Términos.
 
 Al crear una cuenta de Tranqui, aceptas estos Términos. Si ya tienes una cuenta, seguir usando Tranqui después de que estos Términos entren en vigor significa lo mismo. Si no estás de acuerdo con ellos, no crees una cuenta y deja de usar Tranqui.
 
@@ -33,25 +33,25 @@ Si aceptas estos Términos en nombre de una empresa u otra organización, confir
 
 **Tranqui es para adultos. Debes tener 18 años o más para crear una cuenta o usar los Servicios.**
 
-Cuando te registras te pedimos que selecciones un rango de edad. No lo verificamos. Confiamos en lo que nos dices, no recopilamos documentos de identidad ni una fecha de nacimiento para comprobarlo, y preguntar no es verificación de edad. Al usar Tranqui declaras que tienes al menos 18 años.
+Cuando te registras te pedimos que selecciones un rango de edad. No lo verificamos. Confiamos en lo que nos dices, no recopilamos documentos de identidad ni una fecha de nacimiento para comprobarlo, y preguntar no es verificación de edad. Si eliges un rango de edad menor de 18 años, la configuración se detiene y la cuenta no se puede crear. Al usar Tranqui declaras que tienes al menos 18 años.
 
-Si nos enteramos de que una cuenta pertenece a alguien menor de 18 años, la cerraremos y eliminaremos su contenido. Si crees que una persona menor de 18 tiene una cuenta con nosotros, escribe a [privacidad@apptranqui.com](mailto:privacidad@apptranqui.com) y actuaremos al respecto.
+Si nos enteramos de que una cuenta pertenece a alguien menor de 18 años, la cerraremos y eliminaremos su contenido. Si crees que una persona menor de 18 tiene una cuenta con nosotros, escribe a [privacidad@azeappsllc.com](mailto:privacidad@azeappsllc.com) y actuaremos al respecto.
 
 También confirmas que no tienes prohibido usar los Servicios bajo las leyes de Estados Unidos ni bajo las del país en el que te encuentras, y que no figuras en ninguna lista gubernamental de sanciones o de partes restringidas.
 
 ## 3. Tu cuenta
 
-Necesitas una cuenta para usar Tranqui. Puedes crear una con una dirección de correo electrónico y una contraseña, o usando Iniciar sesión con Apple.
+Necesitas una cuenta para usar Tranqui. Puedes crear una con una dirección de correo electrónico y una contraseña, o usando Iniciar sesión con Apple o el inicio de sesión con Google.
 
 Tus responsabilidades son simples:
 
 - **Danos información exacta**, y mantenla actualizada.
 - **Guárdate tus credenciales.** Eres responsable de todo lo que ocurra bajo tu cuenta.
-- **Avísanos si algo se ve mal.** Si crees que alguien más entró a tu cuenta, escribe de inmediato a [legal@apptranqui.com](mailto:legal@apptranqui.com).
+- **Avísanos si algo se ve mal.** Si crees que alguien más entró a tu cuenta, escribe de inmediato a [legal@azeappsllc.com](mailto:legal@azeappsllc.com).
 
 Una cuenta por persona. No compartas tu cuenta, no la vendas ni dejes que otra persona la use.
 
-**Para eliminar tu cuenta**, escribe a [privacidad@apptranqui.com](mailto:privacidad@apptranqui.com) y pídenoslo. Una persona atiende el pedido, y eliminamos tu cuenta y su contenido según el calendario establecido en la Sección 10 de la [Política de Privacidad](/privacidad). Eliminar tu cuenta no cancela una suscripción paga — ver la Sección 4.
+**Para eliminar tu cuenta**, abre Perfil en la app y elige Eliminar cuenta. También puedes escribir a [privacidad@azeappsllc.com](mailto:privacidad@azeappsllc.com) y pedírnoslo, y una persona atiende el pedido. En cualquiera de los dos casos, eliminamos tu cuenta y su contenido según el calendario establecido en la Sección 10 de la [Política de Privacidad](/privacidad). Eliminar tu cuenta no cancela una suscripción paga — ver la Sección 4.
 
 ## 4. Suscripciones, prueba gratuita, renovación y cancelación
 
@@ -223,7 +223,7 @@ Tranqui no tiene funciones de publicación, de compartir ni de comunidad: el con
 >
 > 229 West Ash Street, Lombard, IL 60148
 >
-> Correo electrónico: [legal@apptranqui.com](mailto:legal@apptranqui.com)
+> Correo electrónico: [legal@azeappsllc.com](mailto:legal@azeappsllc.com)
 
 Para ser efectivo, tu aviso debe incluir todo lo siguiente, tal como lo exige el 17 U.S.C. Sección 512(c)(3):
 
@@ -242,21 +242,21 @@ Hacer a sabiendas una tergiversación sustancial en un aviso o en un contraaviso
 
 ## 15. Comunicaciones electrónicas
 
-Cuando usas Tranqui o nos escribes, te estás comunicando con nosotros electrónicamente, y consientes recibir comunicaciones nuestras de forma electrónica — por correo electrónico a la dirección de tu cuenta, o mediante un aviso publicado en apptranqui.com.
+Cuando usas Tranqui o nos escribes, te estás comunicando con nosotros electrónicamente, y consientes recibir comunicaciones nuestras de forma electrónica — por correo electrónico a la dirección de tu cuenta, o mediante un aviso publicado en azeappsllc.com.
 
 Aceptas que las comunicaciones electrónicas satisfacen cualquier requisito legal de que una comunicación conste por escrito, y que los registros y las firmas electrónicas tienen el mismo efecto que los de papel.
 
 **Qué necesitas para recibirlas.** Un dispositivo con conexión a internet, una dirección de correo electrónico en funcionamiento que pueda recibir mensajes nuestros, y un navegador web actual o la app de Tranqui. Si quieres conservar una copia, también necesitas una forma de imprimir o guardar lo que te enviamos.
 
-**Retirar tu consentimiento.** Puedes retirar en cualquier momento tu consentimiento para recibir comunicaciones electrónicas escribiendo a [legal@apptranqui.com](mailto:legal@apptranqui.com). No cobramos por eso. Pero la comunicación electrónica es la forma en que funciona Tranqui — no tenemos un canal en papel para los avisos de cuenta o de suscripción — así que retirar el consentimiento significa que cerraremos tu cuenta. Cancela primero tu suscripción, según la Sección 4.3, o Apple te seguirá cobrando.
+**Retirar tu consentimiento.** Puedes retirar en cualquier momento tu consentimiento para recibir comunicaciones electrónicas escribiendo a [legal@azeappsllc.com](mailto:legal@azeappsllc.com). No cobramos por eso. Pero la comunicación electrónica es la forma en que funciona Tranqui — no tenemos un canal en papel para los avisos de cuenta o de suscripción — así que retirar el consentimiento significa que cerraremos tu cuenta. Cancela primero tu suscripción, según la Sección 4.3, o Apple te seguirá cobrando.
 
-**Copias en papel.** Si quieres una copia en papel de un aviso que te enviamos, pídela a [legal@apptranqui.com](mailto:legal@apptranqui.com) y te la enviaremos por correo postal sin cargo. Dinos a qué dirección mandarla.
+**Copias en papel.** Si quieres una copia en papel de un aviso que te enviamos, pídela a [legal@azeappsllc.com](mailto:legal@azeappsllc.com) y te la enviaremos por correo postal sin cargo. Dinos a qué dirección mandarla.
 
 Te enviaremos mensajes sobre tu cuenta, tu suscripción, la seguridad y los cambios a estos Términos. Esos son parte del servicio y no puedes excluirte de ellos mientras tengas una cuenta. El correo de marketing es aparte, y cada mensaje de marketing lleva un enlace para darse de baja.
 
 Puedes desactivar las notificaciones push de la app en cualquier momento en **Configuración > Notificaciones > Tranqui** en tu dispositivo.
 
-Mantén actualizada la dirección de correo electrónico de tu cuenta, y avísanos a [legal@apptranqui.com](mailto:legal@apptranqui.com) si cambia. Un aviso que enviemos a la dirección de tu cuenta se considera entregado.
+Mantén actualizada la dirección de correo electrónico de tu cuenta, y avísanos a [legal@azeappsllc.com](mailto:legal@azeappsllc.com) si cambia. Un aviso que enviemos a la dirección de tu cuenta se considera entregado.
 
 ## 16. Exclusión de garantías
 
@@ -296,7 +296,7 @@ Esta Sección no se aplica a un reclamo en la medida en que resulte de nuestra p
 
 ## 19. Suspensión y terminación
 
-**Puedes irte cuando quieras.** Cancela tu suscripción a través de Apple como se describe en la Sección 4.3, y escribe a [privacidad@apptranqui.com](mailto:privacidad@apptranqui.com) si quieres que se eliminen tu cuenta y su contenido. Son dos pasos separados, y hacer uno no hace el otro.
+**Puedes irte cuando quieras.** Cancela tu suscripción a través de Apple como se describe en la Sección 4.3, y elimina tu cuenta en la app (Perfil y luego Eliminar cuenta) o escribe a [privacidad@azeappsllc.com](mailto:privacidad@azeappsllc.com) si quieres que se eliminen tu cuenta y su contenido. Son dos pasos separados, y hacer uno no hace el otro.
 
 **Podemos suspender o terminar tu acceso** si incumples estos Términos, si creemos razonablemente que tu cuenta se está usando para cometer fraude o para dañar a alguien, si la ley lo exige, o si dejamos de ofrecer los Servicios. Cuando sea práctico y lícito hacerlo, te avisaremos primero y te daremos la oportunidad de corregir el problema. Ante un incumplimiento grave o reiterado, o cuando una demora causaría daño, podemos actuar de inmediato.
 
@@ -314,7 +314,7 @@ Esta Sección no se aplica a un reclamo en la medida en que resulte de nuestra p
 
 La mayoría de los problemas se pueden resolver sin abogados, y preferimos resolver el tuyo así.
 
-Antes de que cualquiera de los dos inicie un arbitraje o un juicio, la parte que reclama debe enviarle a la otra un aviso por escrito que describa la disputa, la reparación que busca y detalle suficiente para que la otra parte pueda evaluarla. El tuyo se lo envías a AZEApps LLC a 229 West Ash Street, Lombard, IL 60148, o por correo electrónico a [legal@apptranqui.com](mailto:legal@apptranqui.com). El nuestro lo enviamos a la dirección de correo electrónico de tu cuenta.
+Antes de que cualquiera de los dos inicie un arbitraje o un juicio, la parte que reclama debe enviarle a la otra un aviso por escrito que describa la disputa, la reparación que busca y detalle suficiente para que la otra parte pueda evaluarla. El tuyo se lo envías a AZEApps LLC a 229 West Ash Street, Lombard, IL 60148, o por correo electrónico a [legal@azeappsllc.com](mailto:legal@azeappsllc.com). El nuestro lo enviamos a la dirección de correo electrónico de tu cuenta.
 
 Ambas partes tienen entonces 60 días para intentar resolver la disputa de manera informal. Ninguna puede iniciar un arbitraje ni presentar una demanda hasta que hayan pasado esos 60 días. El cómputo de cualquier plazo de prescripción queda suspendido mientras corren los 60 días.
 
@@ -361,7 +361,7 @@ Esta Sección existe para que un gran número de reclamos similares se pueda res
 
 Envíanos un aviso por escrito dentro de los **30 días posteriores a la fecha en que aceptaste estos Términos por primera vez**. Cualquiera de las dos vías sirve:
 
-> Por correo electrónico: [legal@apptranqui.com](mailto:legal@apptranqui.com), con "Arbitration Opt-Out" en el asunto
+> Por correo electrónico: [legal@azeappsllc.com](mailto:legal@azeappsllc.com), con "Arbitration Opt-Out" en el asunto
 >
 > Por correo postal: AZEApps LLC, 229 West Ash Street, Lombard, IL 60148
 
@@ -436,13 +436,13 @@ Las preguntas, los avisos y la correspondencia legal van a:
 >
 > 229 West Ash Street, Lombard, IL 60148
 >
-> Soporte y consultas generales: [tranqui@apptranqui.com](mailto:tranqui@apptranqui.com)
+> Soporte y consultas generales: [tranqui@azeappsllc.com](mailto:tranqui@azeappsllc.com)
 >
-> Legal: [legal@apptranqui.com](mailto:legal@apptranqui.com)
+> Legal: [legal@azeappsllc.com](mailto:legal@azeappsllc.com)
 >
-> Privacidad y pedidos de datos: [privacidad@apptranqui.com](mailto:privacidad@apptranqui.com)
+> Privacidad y pedidos de datos: [privacidad@azeappsllc.com](mailto:privacidad@azeappsllc.com)
 >
-> Sitio web: [apptranqui.com](https://apptranqui.com)
+> Sitio web: [azeappsllc.com](https://azeappsllc.com)
 
 Tanto el correo electrónico como el correo postal son vías para los avisos y la correspondencia legal bajo estos Términos — incluidos el aviso de disputa de la Sección 20.1 y la exclusión del arbitraje de la Sección 20.6, que puedes enviar por cualquiera de las dos vías. Usa las direcciones de arriba y no el formulario de contacto del sitio web, para que lo que envíes llegue a una persona que pueda actuar sobre eso. Para facturación, reembolsos y cancelación, ve primero a Apple — la Sección 4 explica por qué.
 
@@ -451,7 +451,7 @@ Tanto el correo electrónico como el correo postal son vías para los avisos y l
 Si descargaste Tranqui de la Apple App Store, se aplica lo siguiente, y prevalece sobre cualquier cosa en estos Términos que entre en conflicto con ello:
 
 - **Estos Términos son entre tú y AZEApps LLC, no Apple.** Apple no es parte de ellos y no es responsable de Tranqui ni de su contenido.
-- **Apple no tiene obligación de prestar mantenimiento ni soporte** para Tranqui. Si necesitas ayuda con la app, pídenosla a nosotros escribiendo a [tranqui@apptranqui.com](mailto:tranqui@apptranqui.com), no a Apple.
+- **Apple no tiene obligación de prestar mantenimiento ni soporte** para Tranqui. Si necesitas ayuda con la app, pídenosla a nosotros escribiendo a [tranqui@azeappsllc.com](mailto:tranqui@azeappsllc.com), no a Apple.
 - **Las garantías son responsabilidad nuestra.** Si Tranqui no cumple con alguna garantía aplicable, puedes avisarle a Apple, y Apple te reembolsará el precio de compra, si lo hubo. En la máxima medida permitida por la ley, Apple no tiene ninguna otra obligación de garantía de ningún tipo, y cualquier otro reclamo, pérdida, responsabilidad, daño, costo o gasto atribuible a un incumplimiento de garantía es responsabilidad nuestra, sujeto a las Secciones 16 y 17.
 - **Los reclamos sobre el producto son responsabilidad nuestra.** Apple no es responsable de ningún reclamo que hagas tú o un tercero en relación con Tranqui o con tu posesión o uso de la app, incluidos los reclamos de responsabilidad por producto, cualquier reclamo de que Tranqui no cumple un requisito legal o regulatorio, y cualquier reclamo bajo leyes de protección al consumidor, de privacidad o similares. Esos son responsabilidad nuestra, sujeto a estos Términos.
 - **Los reclamos de propiedad intelectual son responsabilidad nuestra.** Si un tercero alega que Tranqui o tu uso de la app infringe su propiedad intelectual, nosotros, y no Apple, somos responsables de investigar, defender, transar y satisfacer ese reclamo.
@@ -462,8 +462,8 @@ Si descargaste Tranqui de la Apple App Store, se aplica lo siguiente, y prevalec
 
 La Sección 1789.3 del Código Civil de California exige que los proveedores de servicios comerciales electrónicos den a sus suscriptores de California el siguiente aviso.
 
-**El proveedor de los Servicios** es AZEApps LLC, 229 West Ash Street, Lombard, IL 60148. No operamos una línea telefónica de atención al público, así que no podemos darte un número que una persona vaya a atender. El correo electrónico es la vía para contactarnos: [tranqui@apptranqui.com](mailto:tranqui@apptranqui.com) para soporte, y las direcciones del comienzo de esta Sección para asuntos legales y de privacidad.
+**El proveedor de los Servicios** es AZEApps LLC, 229 West Ash Street, Lombard, IL 60148. No operamos una línea telefónica de atención al público, así que no podemos darte un número que una persona vaya a atender. El correo electrónico es la vía para contactarnos: [tranqui@azeappsllc.com](mailto:tranqui@azeappsllc.com) para soporte, y las direcciones del comienzo de esta Sección para asuntos legales y de privacidad.
 
 **Cargos.** Tranqui es gratis para descargar. El acceso completo se vende como una suscripción de renovación automática, facturada por Apple a través de la App Store. Los precios difieren según el plan y según el país de la App Store, así que no hay una cifra única que se aplique a todos los suscriptores; Apple te muestra el precio exacto, el período de facturación y las condiciones de renovación en la pantalla de compra antes de que confirmes. La Sección 4 expone por completo las condiciones de la prueba gratuita, la renovación, la cancelación y los reembolsos. No cobramos ningún otro cargo por los Servicios.
 
-**Quejas.** Para resolver una queja sobre los Servicios, o para obtener más información sobre su uso, escribe a [tranqui@apptranqui.com](mailto:tranqui@apptranqui.com) o a la dirección postal de arriba. Si una queja se convierte en una disputa legal, la Sección 20.1 describe qué ocurre después. También puedes contactar a la Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs (Unidad de Asistencia en Quejas de la División de Servicios al Consumidor del Departamento de Asuntos del Consumidor de California) por escrito en 1625 North Market Blvd., Suite N 112, Sacramento, CA 95834, o por teléfono al (800) 952-5210.
+**Quejas.** Para resolver una queja sobre los Servicios, o para obtener más información sobre su uso, escribe a [tranqui@azeappsllc.com](mailto:tranqui@azeappsllc.com) o a la dirección postal de arriba. Si una queja se convierte en una disputa legal, la Sección 20.1 describe qué ocurre después. También puedes contactar a la Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs (Unidad de Asistencia en Quejas de la División de Servicios al Consumidor del Departamento de Asuntos del Consumidor de California) por escrito en 1625 North Market Blvd., Suite N 112, Sacramento, CA 95834, o por teléfono al (800) 952-5210.
