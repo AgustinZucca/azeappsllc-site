@@ -1,7 +1,7 @@
 ---
 title: "Tus opciones de"
 titleAccent: "Privacidad"
-effectiveDate: "2026-08-11"
+effectiveDate: "2026-12-09"
 lastUpdated: "2026-12-09"
 seoTitle: "Tus opciones de privacidad — Tranqui"
 seoDescription: "Cómo excluirte de la venta y del compartir de tu información personal en Tranqui, cómo limitar el uso de tu información personal sensible y qué es lo que nunca compartimos con nadie."

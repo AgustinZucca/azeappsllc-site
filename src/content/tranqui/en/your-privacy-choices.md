@@ -1,7 +1,7 @@
 ---
 title: "Your Privacy"
 titleAccent: "Choices"
-effectiveDate: "2026-08-11"
+effectiveDate: "2026-12-09"
 lastUpdated: "2026-12-09"
 seoTitle: "Your Privacy Choices — Tranqui"
 seoDescription: "Opt out of the sale and sharing of your personal information at Tranqui, limit our use of your sensitive personal information, and see exactly what we never share with anyone."

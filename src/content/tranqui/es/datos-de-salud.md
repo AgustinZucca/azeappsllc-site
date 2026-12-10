@@ -1,7 +1,7 @@
 ---
 title: "Política de Privacidad de"
 titleAccent: "Datos de Salud del Consumidor"
-effectiveDate: "2026-08-11"
+effectiveDate: "2026-12-09"
 lastUpdated: "2026-12-09"
 seoTitle: "Política de Privacidad de Datos de Salud del Consumidor — Tranqui"
 seoDescription: "Cómo Tranqui maneja los datos de salud del consumidor bajo la My Health My Data Act de Washington y la Nevada SB 370."

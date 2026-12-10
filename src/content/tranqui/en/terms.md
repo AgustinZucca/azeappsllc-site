@@ -1,7 +1,7 @@
 ---
 title: "Terms and"
 titleAccent: "Conditions"
-effectiveDate: "2026-08-11"
+effectiveDate: "2026-12-09"
 lastUpdated: "2026-12-09"
 seoTitle: "Terms and Conditions — Tranqui"
 seoDescription: "The agreement between you and AZEApps LLC for using Tranqui, including subscription and cancellation terms, disclaimers, and binding arbitration."

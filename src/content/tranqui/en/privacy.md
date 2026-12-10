@@ -1,7 +1,7 @@
 ---
 title: "Privacy"
 titleAccent: "Policy"
-effectiveDate: "2026-08-11"
+effectiveDate: "2026-12-09"
 lastUpdated: "2026-12-09"
 seoTitle: "Privacy Policy — Tranqui"
 seoDescription: "How Tranqui collects, uses, and protects your information, including your rights under US state privacy laws and Latin American data protection laws."

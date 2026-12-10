@@ -1,7 +1,7 @@
 ---
 title: "Consumer Health Data"
 titleAccent: "Privacy Policy"
-effectiveDate: "2026-08-11"
+effectiveDate: "2026-12-09"
 lastUpdated: "2026-12-09"
 seoTitle: "Consumer Health Data Privacy Policy — Tranqui"
 seoDescription: "How Tranqui handles consumer health data under Washington's My Health My Data Act and Nevada SB 370."
