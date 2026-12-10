@@ -7,3 +7,15 @@
   --font-sans: var(--font-inter), system-ui, sans-serif;
   --font-serif: var(--font-playfair), Georgia, serif;
 }
+
+/* Tranqui legal documents (rendered from markdown) */
+.legal h3 { font-family: var(--font-serif); font-size: 1.25rem; font-weight: 700; color: var(--color-navy); margin: 2rem 0 0.75rem; }
+.legal ol { list-style: decimal; padding-left: 1.5rem; margin-bottom: 1rem; }
+.legal hr { border-color: color-mix(in srgb, var(--color-navy) 15%, transparent); margin: 2.5rem 0; }
+.legal blockquote { border-left: 3px solid color-mix(in srgb, var(--color-navy) 25%, transparent); padding-left: 1.25rem; margin: 1.5rem 0; }
+.legal blockquote p { margin-bottom: 0.25rem; }
+.legal table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 1rem; display: block; overflow-x: auto; }
+.legal th, .legal td { border: 1px solid color-mix(in srgb, var(--color-navy) 15%, transparent); padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; }
+.legal th { background: white; color: var(--color-navy); font-weight: 600; }
+.legal .callout-warning { background: white; border: 1px solid color-mix(in srgb, var(--color-navy) 25%, transparent); border-radius: 1rem; padding: 1.25rem 1.5rem; margin: 2rem 0; }
+.legal .callout-warning > :last-child { margin-bottom: 0; }

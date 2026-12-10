@@ -37,6 +37,10 @@ const apps: App[] = [
     appStoreUrl:
       "https://apps.apple.com/us/app/tranqui-bienestar-emocional/id6757107339",
     icon: "/tranqui-icon.png",
+    links: [
+      { label: "Terms", href: "/tranqui/terms" },
+      { label: "Privacy", href: "/tranqui/privacy" },
+    ],
   },
 ];
 
