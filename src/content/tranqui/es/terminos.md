@@ -436,7 +436,7 @@ Las preguntas, los avisos y la correspondencia legal van a:
 >
 > 229 West Ash Street, Lombard, IL 60148
 >
-> Soporte y consultas generales: [tranqui@azeappsllc.com](mailto:tranqui@azeappsllc.com)
+> Soporte y consultas generales: [tranquiapp@azeappsllc.com](mailto:tranquiapp@azeappsllc.com)
 >
 > Legal: [legal@azeappsllc.com](mailto:legal@azeappsllc.com)
 >
@@ -451,7 +451,7 @@ Tanto el correo electrónico como el correo postal son vías para los avisos y l
 Si descargaste Tranqui de la Apple App Store, se aplica lo siguiente, y prevalece sobre cualquier cosa en estos Términos que entre en conflicto con ello:
 
 - **Estos Términos son entre tú y AZEApps LLC, no Apple.** Apple no es parte de ellos y no es responsable de Tranqui ni de su contenido.
-- **Apple no tiene obligación de prestar mantenimiento ni soporte** para Tranqui. Si necesitas ayuda con la app, pídenosla a nosotros escribiendo a [tranqui@azeappsllc.com](mailto:tranqui@azeappsllc.com), no a Apple.
+- **Apple no tiene obligación de prestar mantenimiento ni soporte** para Tranqui. Si necesitas ayuda con la app, pídenosla a nosotros escribiendo a [tranquiapp@azeappsllc.com](mailto:tranquiapp@azeappsllc.com), no a Apple.
 - **Las garantías son responsabilidad nuestra.** Si Tranqui no cumple con alguna garantía aplicable, puedes avisarle a Apple, y Apple te reembolsará el precio de compra, si lo hubo. En la máxima medida permitida por la ley, Apple no tiene ninguna otra obligación de garantía de ningún tipo, y cualquier otro reclamo, pérdida, responsabilidad, daño, costo o gasto atribuible a un incumplimiento de garantía es responsabilidad nuestra, sujeto a las Secciones 16 y 17.
 - **Los reclamos sobre el producto son responsabilidad nuestra.** Apple no es responsable de ningún reclamo que hagas tú o un tercero en relación con Tranqui o con tu posesión o uso de la app, incluidos los reclamos de responsabilidad por producto, cualquier reclamo de que Tranqui no cumple un requisito legal o regulatorio, y cualquier reclamo bajo leyes de protección al consumidor, de privacidad o similares. Esos son responsabilidad nuestra, sujeto a estos Términos.
 - **Los reclamos de propiedad intelectual son responsabilidad nuestra.** Si un tercero alega que Tranqui o tu uso de la app infringe su propiedad intelectual, nosotros, y no Apple, somos responsables de investigar, defender, transar y satisfacer ese reclamo.
@@ -462,8 +462,8 @@ Si descargaste Tranqui de la Apple App Store, se aplica lo siguiente, y prevalec
 
 La Sección 1789.3 del Código Civil de California exige que los proveedores de servicios comerciales electrónicos den a sus suscriptores de California el siguiente aviso.
 
-**El proveedor de los Servicios** es AZEApps LLC, 229 West Ash Street, Lombard, IL 60148. No operamos una línea telefónica de atención al público, así que no podemos darte un número que una persona vaya a atender. El correo electrónico es la vía para contactarnos: [tranqui@azeappsllc.com](mailto:tranqui@azeappsllc.com) para soporte, y las direcciones del comienzo de esta Sección para asuntos legales y de privacidad.
+**El proveedor de los Servicios** es AZEApps LLC, 229 West Ash Street, Lombard, IL 60148. No operamos una línea telefónica de atención al público, así que no podemos darte un número que una persona vaya a atender. El correo electrónico es la vía para contactarnos: [tranquiapp@azeappsllc.com](mailto:tranquiapp@azeappsllc.com) para soporte, y las direcciones del comienzo de esta Sección para asuntos legales y de privacidad.
 
 **Cargos.** Tranqui es gratis para descargar. El acceso completo se vende como una suscripción de renovación automática, facturada por Apple a través de la App Store. Los precios difieren según el plan y según el país de la App Store, así que no hay una cifra única que se aplique a todos los suscriptores; Apple te muestra el precio exacto, el período de facturación y las condiciones de renovación en la pantalla de compra antes de que confirmes. La Sección 4 expone por completo las condiciones de la prueba gratuita, la renovación, la cancelación y los reembolsos. No cobramos ningún otro cargo por los Servicios.
 
-**Quejas.** Para resolver una queja sobre los Servicios, o para obtener más información sobre su uso, escribe a [tranqui@azeappsllc.com](mailto:tranqui@azeappsllc.com) o a la dirección postal de arriba. Si una queja se convierte en una disputa legal, la Sección 20.1 describe qué ocurre después. También puedes contactar a la Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs (Unidad de Asistencia en Quejas de la División de Servicios al Consumidor del Departamento de Asuntos del Consumidor de California) por escrito en 1625 North Market Blvd., Suite N 112, Sacramento, CA 95834, o por teléfono al (800) 952-5210.
+**Quejas.** Para resolver una queja sobre los Servicios, o para obtener más información sobre su uso, escribe a [tranquiapp@azeappsllc.com](mailto:tranquiapp@azeappsllc.com) o a la dirección postal de arriba. Si una queja se convierte en una disputa legal, la Sección 20.1 describe qué ocurre después. También puedes contactar a la Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs (Unidad de Asistencia en Quejas de la División de Servicios al Consumidor del Departamento de Asuntos del Consumidor de California) por escrito en 1625 North Market Blvd., Suite N 112, Sacramento, CA 95834, o por teléfono al (800) 952-5210.

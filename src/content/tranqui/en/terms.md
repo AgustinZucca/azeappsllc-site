@@ -436,7 +436,7 @@ Questions, notices, and legal correspondence go to:
 >
 > 229 West Ash Street, Lombard, IL 60148
 >
-> Support and general questions: [tranqui@azeappsllc.com](mailto:tranqui@azeappsllc.com)
+> Support and general questions: [tranquiapp@azeappsllc.com](mailto:tranquiapp@azeappsllc.com)
 >
 > Legal: [legal@azeappsllc.com](mailto:legal@azeappsllc.com)
 >
@@ -451,7 +451,7 @@ Email and post are both routes for notices and legal correspondence under these 
 If you downloaded Tranqui from the Apple App Store, the following applies, and it prevails over anything in these Terms that conflicts with it:
 
 - **These Terms are between you and AZEApps LLC, not Apple.** Apple is not a party to them and is not responsible for Tranqui or its content.
-- **Apple has no obligation to provide maintenance or support** for Tranqui. If you need help with the app, email us at [tranqui@azeappsllc.com](mailto:tranqui@azeappsllc.com), not Apple.
+- **Apple has no obligation to provide maintenance or support** for Tranqui. If you need help with the app, email us at [tranquiapp@azeappsllc.com](mailto:tranquiapp@azeappsllc.com), not Apple.
 - **Warranties are our responsibility.** If Tranqui fails to conform to any applicable warranty, you may tell Apple, and Apple will refund the purchase price if any. To the maximum extent permitted by law, Apple has no other warranty obligation of any kind, and any other claim, loss, liability, damage, cost, or expense attributable to a failure to conform to a warranty is our responsibility, subject to Sections 16 and 17.
 - **Product claims are our responsibility.** Apple is not responsible for any claim by you or a third party relating to Tranqui or your possession or use of it, including product liability claims, any claim that Tranqui fails to conform to a legal or regulatory requirement, and any claim under consumer protection, privacy, or similar law. Those are our responsibility, subject to these Terms.
 - **Intellectual property claims are our responsibility.** If a third party claims that Tranqui or your use of it infringes their intellectual property, we, not Apple, are responsible for investigating, defending, settling, and discharging that claim.
@@ -462,8 +462,8 @@ If you downloaded Tranqui from the Apple App Store, the following applies, and i
 
 California Civil Code Section 1789.3 requires providers of electronic commercial services to give their California subscribers the following notice.
 
-**The provider of the Services** is AZEApps LLC, 229 West Ash Street, Lombard, IL 60148. We do not operate a public telephone line, so we cannot give you a number that a person would answer. Email is how we are reached: [tranqui@azeappsllc.com](mailto:tranqui@azeappsllc.com) for support, and the addresses at the top of this Section for legal and privacy matters.
+**The provider of the Services** is AZEApps LLC, 229 West Ash Street, Lombard, IL 60148. We do not operate a public telephone line, so we cannot give you a number that a person would answer. Email is how we are reached: [tranquiapp@azeappsllc.com](mailto:tranquiapp@azeappsllc.com) for support, and the addresses at the top of this Section for legal and privacy matters.
 
 **Charges.** Tranqui is free to download. Full access is sold as an auto-renewing subscription, billed by Apple through the App Store. Prices differ by plan and by App Store country, so no single figure applies to every subscriber; Apple shows you the exact price, the billing period, and the renewal terms on the purchase screen before you confirm. Section 4 sets out the free trial, renewal, cancellation, and refund terms in full. We impose no other charges for the Services.
 
-**Complaints.** To resolve a complaint about the Services, or to get more information about using them, email [tranqui@azeappsllc.com](mailto:tranqui@azeappsllc.com), or write to the postal address above. If a complaint becomes a legal dispute, Section 20.1 describes what happens next. You may also contact the Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs in writing at 1625 North Market Blvd., Suite N 112, Sacramento, CA 95834, or by telephone at (800) 952-5210.
+**Complaints.** To resolve a complaint about the Services, or to get more information about using them, email [tranquiapp@azeappsllc.com](mailto:tranquiapp@azeappsllc.com), or write to the postal address above. If a complaint becomes a legal dispute, Section 20.1 describes what happens next. You may also contact the Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs in writing at 1625 North Market Blvd., Suite N 112, Sacramento, CA 95834, or by telephone at (800) 952-5210.
