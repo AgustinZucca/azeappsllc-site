@@ -6,8 +6,8 @@ import ResetPasswordForm from "./ResetPasswordForm";
 // search engines and out of the Referer header. This page must never load
 // analytics or third-party scripts.
 export const metadata: Metadata = {
-  title: "Restablecer contraseña — Tranqui",
-  description: "Elige una nueva contraseña para tu cuenta de Tranqui.",
+  title: "Tranqui — Restablecer contraseña · Reset password",
+  description: "Elige una nueva contraseña para tu cuenta de Tranqui. Choose a new password for your Tranqui account.",
   robots: { index: false, follow: false },
   referrer: "no-referrer",
 };
@@ -15,9 +15,6 @@ export const metadata: Metadata = {
 export default function ResetPassword() {
   return (
     <Prose>
-      <p className="text-sm font-semibold mb-2">Tranqui</p>
-      <h1>Restablecer contraseña</h1>
-      <p className="text-navy/60">Elige una nueva contraseña para tu cuenta de Tranqui.</p>
       <ResetPasswordForm />
     </Prose>
   );
