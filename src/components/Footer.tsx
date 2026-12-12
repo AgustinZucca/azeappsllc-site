@@ -18,6 +18,9 @@ export default function Footer() {
             <Link href="/apps" className="text-navy/70 hover:text-navy text-sm transition-colors">
               Apps
             </Link>
+            <Link href="/contact" className="text-navy/70 hover:text-navy text-sm transition-colors">
+              Contact
+            </Link>
           </div>
           <a
             href="mailto:admin@azeappsllc.com"
